@@ -1,16 +1,16 @@
 # Eyes • Annex
 
-**[Download for Windows x64](https://github.com/interpolly/Eyes-Annex/releases/latest)** · [Screenshots](#screenshots) · [Controls](#controls) · [Report a bug](https://github.com/interpolly/Eyes-Annex/issues)
+**[Download for Windows x64](https://github.com/interpolly/Eyes-Annex/releases/latest)** · [What changed](CHANGELOG.md) · [Screenshots](#screenshots) · [Controls](#controls) · [Report a bug](https://github.com/interpolly/Eyes-Annex/issues)
 
 ![Annex title card with a sliver of light between two wooden doors](screenshots/annex.png)
 
 You hear a heartbeat behind a closed door. The last bag is on the other side. Do you throw a bottle down the hall, slip into a locker, or risk a look through your pursuer’s eyes?
 
-**Annex** is an unofficial single-player horror mod inspired by *Eyes* 2.2. Choose a building and a pursuer, collect enough bags, then make it back to the exit. In **DEAD!**, all three buildings share one snowbound estate.
+**Annex** is an unofficial single-player horror mod inspired by *Eyes* 2.2. Choose a building and a pursuer, collect enough bags, then make it back to the exit. In **DEAD!**, you must enter all three buildings on one snowbound estate before you can collect your 100th bag.
 
 ## Play
 
-1. Open [Releases](https://github.com/interpolly/Eyes-Annex/releases/latest) and download **`Eyes-Annex-Win64-89f3e9e.zip`** under **Assets**. GitHub’s automatic source archives contain only this guide and the screenshots.
+1. Open [Releases](https://github.com/interpolly/Eyes-Annex/releases/latest) and download **`Eyes-Annex-Win64-b0ba891.zip`** under **Assets**. GitHub’s automatic source archives contain the guide, changelog and screenshots.
 2. Use **Extract All** to unpack the entire ZIP into a new folder you can write to. Keep the files together.
 3. Open **`Eyes-Annex`** and run **`Annex6.exe`**. For a first run, try **Mansion** with **Krasue** on **Normal**.
 
@@ -20,10 +20,10 @@ You hear a heartbeat behind a closed door. The last bag is on the other side. Do
 In PowerShell, run the following command in your download folder.
 
 ```powershell
-Get-FileHash .\Eyes-Annex-Win64-89f3e9e.zip -Algorithm SHA256
+Get-FileHash .\Eyes-Annex-Win64-b0ba891.zip -Algorithm SHA256
 ```
 
-The SHA-256 value for build `89f3e9e` is `38c20c46d6f4e06b61bc3b95c68e0a63643d8d53e07631251719a4652426a47b`.
+The SHA-256 value for build `b0ba891` is `cd38ce8b0ab9fa902fa21cea2116b278dd340be5870f2f27d204cd771e566223`.
 
 </details>
 
@@ -35,12 +35,14 @@ The game runs offline on 64-bit Windows using Direct3D 11. No installer or Unity
 
 Play **Mansion**, **Hospital** or **School** against **Krasue**, **Charlie**, **Good Boy** or **Witch**. A sprint can give away your position. A bolted door buys a few seconds. A bag tied in red counts for three, but dims your flashlight.
 
-| Difficulty | Bags to escape | Flashlight at full charge |
-| --- | ---: | --- |
-| Normal | 20 | Unlimited |
-| Hard | 30 | 15 minutes |
-| Impossible | 40 | 12 minutes |
-| DEAD! | 100 | 12 minutes |
+| Difficulty | Bags to escape | Flashlight at full charge | Hunter speed in a chase |
+| --- | ---: | --- | ---: |
+| Normal | 20 | Unlimited | 5.70 m/s |
+| Hard | 30 | 15 minutes | 6.00 m/s |
+| Impossible | 40 | 12 minutes | 6.18 m/s |
+| DEAD! | 100 | 12 minutes | 6.18 m/s |
+
+At full stamina you can sprint at **6.00 m/s** on level ground. On Normal you can pull ahead. On Hard you can hold a lead until you tire. On Impossible and DEAD!, look for a hiding place before you start running.
 
 ### DEAD! — All maps in one
 
@@ -48,7 +50,11 @@ Select the difficulty after **Impossible**. You start at the south gate. For the
 
 Cross the forest or take the service tunnels. Watch the heartbeat indicator, keep track of the nearest locker, and save your seven seconds of invisibility for a bad crossing. You can still make noise while invisible. The ability recharges every two minutes.
 
-Bring 100 bags back to the south gate. If you die, the run starts over.
+Enter the **Mansion, Hospital and School** in any order. Check the **BUILDINGS** counter or press **M** to see visited buildings in green. If a pickup would bring your total to 100 or more too early, the bag stays in place and the game tells you where to go. This also applies to cursed bags.
+
+Return to the south gate with 100 bags to escape. Death resets the run, including building visits.
+
+[![The DEAD! map with the Mansion, Hospital and School marked in green and the counter at 3/3](screenshots/dead-route.png)](screenshots/dead-route.png)
 
 ## Screenshots
 
